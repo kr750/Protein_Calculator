@@ -8,9 +8,9 @@ activity_level = int(input("\n Select your activity level:"))
 if activity_level == 1:
     print("The protein you need per day is ",weight * 0.8,"Grams")
 elif activity_level == 2:
-    print("The protien you need per day is ",weight * 1.2,"Grams")
+    print("The protein you need per day is ",weight * 1.2,"Grams")
 elif activity_level == 3:
-    print("The protien you need per day is ",weight * 1.8,"Grams")
+    print("The protein you need per day is ",weight * 1.8,"Grams")
 else:
     print("The input is wrong")
 
