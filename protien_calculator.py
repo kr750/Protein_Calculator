@@ -6,11 +6,11 @@ print("2 for light activity level")
 print("3 for heavy activity level and muscle building")
 activity_level = int(input("\n Select your activity level:"))
 if activity_level == 1:
-    print("The protein you need per day is ",weight * 0.8)
+    print("The protein you need per day is ",weight * 0.8,"Grams")
 elif activity_level == 2:
-    print("The protien you need per day is ",weight * 1.2)
+    print("The protien you need per day is ",weight * 1.2,"Grams")
 elif activity_level == 3:
-    print("The protien you need per day is ",weight * 1.8)
+    print("The protien you need per day is ",weight * 1.8,"Grams")
 else:
     print("The input is wrong")
 
